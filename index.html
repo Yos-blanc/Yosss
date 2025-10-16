@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portafolio | José Rodríguez</title>
+  <meta name="description" content="Portafolio de José Rodríguez — EVyND: diseño web, marketing, contenido audiovisual, identidad de marca y community management.">
+  <link rel="preload" href="assets/imgs/San.png" as="image" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <!-- Fondo animado -->
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <!-- Header con logo + menú -->
+  <header class="nav">
+    <a href="#hero" class="logo" aria-label="Ir al inicio">
+      <img src="assets/imgs/Logo.png" class="logo__img" alt="Logo de José Rodríguez" loading="eager" decoding="async" fetchpriority="high" />
+      <span class="logo__text" data-scramble>YB Desing Co.</span>
+    </a>
+    <button class="nav__toggle" aria-label="Abrir menú" id="burger">☰</button>
+    <nav class="nav__menu" id="menu">
+      <a href="#about">Sobre mí</a>
+      <a href="#work">Proyectos</a>
+      <a href="#experience">Experiencia</a>
+      <a href="#skills">Habilidades</a>
+      <a href="#gallery">Galería</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="hero__content">
+      <h1 class="glitch" data-text="Transformando ideas en experiencias">Transformando ideas en experiencias</h1>
+      <p class="subtitle">Diseño web · Marketing · Contenido audiovisual · Identidad de marca</p>
+      <div class="cta">
+        <a class="btn btn--primary magnet" href="#work">Ver proyectos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre mí -->
+  <section id="about" class="section">
+    <div class="container two-col">
+      <div>
+        <h2 data-reveal>Sobre mí</h2>
+        <p data-reveal>
+          Hola, soy <strong>José Rodríguez</strong> estudiante de
+          <strong>Entornos Virtuales y Negocios Digitales</strong>. Me enfoco en
+          <strong>diseño web</strong>, <strong>marketing digital</strong>,
+          <strong>contenido audiovisual</strong> e <strong>identidad de marca</strong>.
+          Disfruto el rol de <strong>Community Manager</strong> por la interacción con el público digital
+          y la evaluación de <strong>métricas</strong> para planificar campañas, cubrir necesidades
+          y <strong>calendarizar</strong> publicaciones.
+        </p>
+
+        <ul class="badges" data-reveal>
+          <li>Diseño Web</li><li>UI/UX</li><li>Marketing</li>
+          <li>Community Manager</li><li>Contenido Audiovisual</li>
+          <li>Identidad de Marca</li><li>Analítica & Métricas</li>
+        </ul>
+
+        <div class="services" data-reveal>
+          <h3>Servicios</h3>
+          <ul>
+            <li>Diseño y desarrollo de sitios responsivos</li>
+            <li>Estrategia y calendarización de contenidos</li>
+            <li>Dirección de arte e identidad visual</li>
+            <li>Optimización de métricas (alcance, engagement, CTR)</li>
+          </ul>
+        </div>
+
+        <div class="links" data-reveal>
+          <a class="link" href="mailto:tucorreo@ejemplo.com">Escríbeme</a>
+          <a class="link" href="Cv.pdf" target="_blank" rel="noopener">CV en PDF ↗</a>
+        </div>
+      </div>
+
+      <!-- Avatar más pequeño -->
+      <figure class="card profile-card tilt" data-reveal>
+        <img src="assets/imgs/Yo2.jpg" alt="Foto de José Rodríguez" class="avatar" loading="lazy" decoding="async" />
+        <figcaption class="card__foot text-center">
+  <strong>José de Jesús Rodríguez Domínguez</strong>
+  <span>20 años · Community Manager</span>
+</figcaption>
+
+      </figure>
+    </div>
+  </section>
+  <!-- Stack de software -->
+<section id="stack" class="section section--alt">
+  <div class="container">
+    <h2 data-reveal>Software</h2>
+
+    <div class="stack-grid">
+      <figure class="stack-item tilt" data-reveal>
+        <img src="assets/imgs/Ai.jpg" alt="Adobe Illustrator" loading="lazy" decoding="async" />
+        <figcaption>Adobe Illustrator</figcaption>
+      </figure>
+
+      <figure class="stack-item tilt" data-reveal>
+        <img src="assets/imgs/ps.jpg" alt="Adobe Photoshop" loading="lazy" decoding="async" />
+        <figcaption>Adobe Photoshop</figcaption>
+      </figure>
+
+      <figure class="stack-item tilt" data-reveal>
+        <img src="assets/imgs/B.png" alt="Blender" loading="lazy" decoding="async" />
+        <figcaption>Blender</figcaption>
+      </figure>
+
+      <figure class="stack-item tilt" data-reveal>
+        <img src="assets/imgs/ae.jpg" alt="Adobe After Effects" loading="lazy" decoding="async" />
+        <figcaption>After Effects</figcaption>
+      </figure>
+
+      <figure class="stack-item tilt" data-reveal>
+        <img src="assets/imgs/Cv.webp" alt="Canva" loading="lazy" decoding="async" />
+        <figcaption>Canva</figcaption>
+      </figure>
+
+      <figure class="stack-item tilt" data-reveal>
+        <img src="assets/imgs/Visual_Studio_Code_1.35_icon.svg.png" alt="Visual Studio Code" loading="lazy" decoding="async" />
+        <figcaption>Visual Studio Code</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Proyectos (ahora 6) -->
+  <section id="work" class="section">
+    <div class="container">
+      <h2 data-reveal>Proyectos destacados</h2>
+      <div class="grid projects">
+
+        <!-- 1 -->
+        <article class="project card tilt" data-reveal>
+          <img src="assets/imgs/A.JPG" alt="Santuario Café" class="project__img" loading="lazy" decoding="async" />
+          <div class="project__body">
+            <h3>Brand & Web — Santuario Café</h3>
+            <p>Sitio responsive, guía visual y micro-animaciones. Paleta cálida, experiencia zen.</p>
+            <div class="chips"><span>Diseño Web</span><span>UI/UX</span><span>Marketing</span></div>
+            
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="project card tilt" data-reveal>
+          <img src="assets/imgs/Maq.png" alt="Prototipos y maquetación" class="project__img" loading="lazy" decoding="async" />
+          <div class="project__body">
+            <h3>Prototipos & Maquetación</h3>
+            <p>Wireframes, pruebas con usuarios y maquetación semántica accesible.</p>
+            <div class="chips"><span>UI</span><span>Prototipado</span><span>Accesibilidad</span></div>
+            
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="project card tilt" data-reveal>
+          <img src="assets/imgs/IMG_2010.JPG" alt="Contenido audiovisual" class="project__img" loading="lazy" decoding="async" />
+          <div class="project__body">
+            <h3>Contenido Audiovisual</h3>
+            <p>Animaciones, motion y edición para campañas con foco en retención.</p>
+            <div class="chips"><span>Motion</span><span>Edición</span><span>Brand</span></div>
+           
+          </div>
+        </article>
+
+        <!-- 4 NUEVO -->
+        <article class="project card tilt" data-reveal>
+          <img src="assets/imgs/Inventario.png" alt="Sistema de inventario" class="project__img" loading="lazy" decoding="async" />
+          <div class="project__body">
+            <h3>Dashboard — Inventario & Ventas</h3>
+            <p>Panel sencillo para control de insumos y proyección de compras.</p>
+            <div class="chips"><span>UI</span><span>Data Viz</span><span>JS</span></div>
+            
+          </div>
+        </article>
+
+        <!-- 5 NUEVO -->
+        <article class="project card tilt" data-reveal>
+          <img src="assets/imgs/yb.png" alt="Landing de campañas" class="project__img" loading="lazy" decoding="async" />
+          <div class="project__body">
+            <h3>Landing — Campaña Estacional</h3>
+            <p>Landing de alto CTR con pruebas A/B y medición de eventos.</p>
+            <div class="chips"><span>Marketing</span><span>Analytics</span><span>SEO</span></div>
+            
+          </div>
+        </article>
+
+        <!-- 6 NUEVO -->
+       <article class="project card tilt" data-reveal id="proj-branding">
+  <img src="assets/imgs/Vk.png"
+       alt="Branding e identidad para YB Coffee"
+       class="project__img" loading="lazy" decoding="async" />
+
+  <div class="project__body">
+    <h3>Branding/h3>
+    <p>
+      Identidad de marca completa, paleta cromática y sistema tipográfico.
+    </p>
+
+    <!-- Paleta de color (ejemplo Santuario) -->
+    <div class="swatches" aria-label="Paleta de color">
+      <span style="--c:#693b00" title="#693b00"></span>
+      <span style="--c:#a36920" title="#a36920"></span>
+      <span style="--c:#dcba8c" title="#dcba8c"></span>
+      <span style="--c:#ede0d7" title="#ede0d7"></span>
+      <span style="--c:#d39b5e" title="#d39b5e"></span>
+    </div>
+
+    <div class="chips">
+      <span>Branding</span><span>Identidad</span><span>Guía de marca</span><span>Social</span>
+    </div>
+  </div>
+</article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiencia -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 data-reveal>Experiencia</h2>
+      <div class="timeline">
+
+        <div class="t-item" data-reveal>
+          <div class="t-bullet"></div>
+          <div class="t-content">
+            <h3>Santuario Café — Community Manager</h3>
+            <p class="t-meta">2024–2025 · León, GTO</p>
+            <ul>
+              <li>Planificación y calendarización de contenido mensual (IG/FB/TikTok).</li>
+              <li>Optimización de métricas: +28% engagement y +35% alcance en 3 meses.</li>
+              <li>Producción audiovisual (reels, stories, fotografía de producto).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="t-item" data-reveal>
+          <div class="t-bullet"></div>
+          <div class="t-content">
+            <h3>Esencia Estudio Floral & Coffee — Diseñador Digital</h3>
+            <p class="t-meta">2024 · León, GTO</p>
+            <ul>
+              <li>Identidad visual y lineamientos de marca para puntos de contacto.</li>
+              <li>Apoyo en menús, flyers y piezas promocionales.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="t-item" data-reveal>
+          <div class="t-bullet"></div>
+          <div class="t-content">
+            <h3>Freelance — UI/UX & Marketing</h3>
+            <p class="t-meta">2023–presente</p>
+            <ul>
+              <li>Diseño de sitios responsivos y optimización SEO on-page.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Habilidades + Métricas -->
+  <section id="skills" class="section section--alt">
+    <div class="container">
+      <h2 data-reveal>Habilidades</h2>
+
+      <div class="skills-grid">
+        <div class="skill" data-reveal>
+          <span>Diseño Web</span>
+          <div class="bar"><div style="--val:92%"></div></div>
+        </div>
+        <div class="skill" data-reveal>
+          <span>Marketing & Estrategia</span>
+          <div class="bar"><div style="--val:88%"></div></div>
+        </div>
+        <div class="skill" data-reveal>
+          <span>Community Management</span>
+          <div class="bar"><div style="--val:90%"></div></div>
+        </div>
+        <div class="skill" data-reveal>
+          <span>Contenido Audiovisual</span>
+          <div class="bar"><div style="--val:85%"></div></div>
+        </div>
+        <div class="skill" data-reveal>
+          <span>Identidad de Marca</span>
+          <div class="bar"><div style="--val:87%"></div></div>
+        </div>
+        <div class="skill" data-reveal>
+          <span>Analítica & Métricas</span>
+          <div class="bar"><div style="--val:82%"></div></div>
+        </div>
+      </div>
+
+      <div class="stats" id="stats">
+        <div class="stat" data-reveal>
+          <span class="num" data-target="120">0</span>
+          <small>Piezas de contenido</small>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="num" data-target="6">0</span>
+          <small>Proyectos web</small>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="num" data-target="3">0</span>
+          <small>Campañas estacionales</small>
+        </div>
+        <div class="stat" data-reveal>
+          <span class="num" data-target="28">0</span>
+          <small>% de engagement ↑</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 data-reveal>Galería</h2>
+      <div class="masonry" id="galleryGrid">
+        <img src="assets/imgs/Inventario.png" alt="Inventario" class="zoom" loading="lazy" decoding="async" />
+        <img src="assets/imgs/L1.png" alt="L1" class="zoom" loading="lazy" decoding="async" />
+        <img src="assets/imgs/Vk.png" alt="VK" class="zoom" loading="lazy" decoding="async" />
+        <img src="assets/imgs/Ss.png" alt="Screens" class="zoom" loading="lazy" decoding="async" />
+        <img src="assets/imgs/Sp.png" alt="Santuario pieza" class="zoom" loading="lazy" decoding="async" />
+        <img src="assets/imgs/San.png" alt="Santuario" class="zoom" loading="lazy" decoding="async" />
+         <img src="assets/imgs/Logo.png" alt="Inventario" class="zoom" loading="lazy" decoding="async" />
+         <img src="assets/imgs/IMG_1967.JPG" alt="Screens" class="zoom" loading="lazy" decoding="async" />
+        <img src="assets/imgs/IMG_3093.JPG" alt="Santuario pieza" class="zoom" loading="lazy" decoding="async" />
+        <img src="assets/imgs/IMG_2709.JPG" alt="Santuario" class="zoom" loading="lazy" decoding="async" />
+         <img src="assets/imgs/yb.png" alt="Inventario" class="zoom" loading="lazy" decoding="async" />
+         <img src="assets/imgs/Cafetera2.jpg" alt="Santuario" class="zoom" loading="lazy" decoding="async" />
+         <img src="assets/imgs/Cal.png" alt="Santuario pieza" class="zoom" loading="lazy" decoding="async" />
+        <img src="assets/imgs/d.jpg" alt="Santuario" class="zoom" loading="lazy" decoding="async" />
+         <img src="assets/imgs/Plantilla.png" alt="Inventario" class="zoom" loading="lazy" decoding="async" />
+         <img src="assets/imgs/Bebida.png" alt="Santuario" class="zoom" loading="lazy" decoding="async" />
+      </div>
+    </div>
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox__close" id="lbClose" aria-label="Cerrar">×</button>
+      <img id="lbImg" alt="preview" />
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contact" class="section">
+    <div class="container two-col">
+      <div>
+        <h2 data-reveal>Contacto</h2>
+        <p data-reveal>¿Tienes una idea? Hagámosla real. Respondo en 24h.</p>
+        <div class="social" data-reveal>
+          <a href="mailto:yosblanc@gmail.com" class="btn btn--primary magnet">Correo</a>
+          <a href="https://www.instagram.com/itsyossco?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw== target="_blank" class="btn" rel="noopener">Instagram ↗</a>
+        </div>
+      </div>
+
+      <form class="form card" id="contactForm" novalidate>
+        <label>Nombre
+          <input type="text" name="name" required />
+        </label>
+        <label>Correo
+          <input type="email" name="email" required />
+        </label>
+        <label>Mensaje
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary magnet">Enviar</button>
+        <p class="form__msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© 2025 — YB Design Co.</span>
+      <a href="#hero">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
